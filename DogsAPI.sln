@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdocaoAPI", "AdocaoAPI\AdocaoAPI.csproj", "{0D6C0199-355F-4306-91E4-4F2F6D2191B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DogLibrary", "DogLibrary\DogLibrary.csproj", "{CC5DD956-D782-4157-BCD6-1997D65385FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0D6C0199-355F-4306-91E4-4F2F6D2191B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D6C0199-355F-4306-91E4-4F2F6D2191B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D6C0199-355F-4306-91E4-4F2F6D2191B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D6C0199-355F-4306-91E4-4F2F6D2191B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC5DD956-D782-4157-BCD6-1997D65385FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC5DD956-D782-4157-BCD6-1997D65385FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC5DD956-D782-4157-BCD6-1997D65385FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC5DD956-D782-4157-BCD6-1997D65385FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {15FCEF73-10A8-41AF-B679-5B600D618CB8}
+	EndGlobalSection
+EndGlobal

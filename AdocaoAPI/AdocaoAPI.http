@@ -1,0 +1,6 @@
+@AdocaoAPI_HostAddress = http://localhost:5296
+
+GET {{AdocaoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
